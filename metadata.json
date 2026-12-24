@@ -1,0 +1,6 @@
+{
+  "name": "KitabReel Studio",
+  "description": "Create multi-page Urdu & multilingual illustrated quote videos with AI voiceover, page-flip animations, and MP4 export for Long (16:9) & Short (9:16) formats.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

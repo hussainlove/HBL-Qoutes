@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Outfit', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  .font-urdu {
+    font-family: 'Noto Nastaliq Urdu', 'Gulzar', 'Amiri', serif;
+  }
+
+  .font-gulzar {
+    font-family: 'Gulzar', 'Noto Nastaliq Urdu', serif;
+  }
+
+  .font-amiri {
+    font-family: 'Amiri', serif;
+  }
+
+  button:not(:disabled),
+  [role="button"],
+  select:not(:disabled),
+  a[href] {
+    transition:
+      background-color 160ms ease,
+      border-color 160ms ease,
+      color 160ms ease,
+      box-shadow 160ms ease,
+      transform 160ms ease,
+      opacity 160ms ease;
+  }
+
+  button:not(:disabled):hover,
+  [role="button"]:hover {
+    filter: brightness(1.06);
+  }
+
+  button:not(:disabled):active {
+    transform: translateY(0.5px) scale(0.99);
+  }
+
+  select:not(:disabled):hover,
+  input:not([type="range"]):not([type="checkbox"]):not(:disabled):hover,
+  textarea:not(:disabled):hover {
+    border-color: #475569;
+    background-color: #121720;
+    transition: border-color 160ms ease, background-color 160ms ease;
+  }
+
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+
+  input[type="range"] {
+    transition: filter 150ms ease;
+  }
+
+  input[type="range"]:hover {
+    filter: brightness(1.12);
+  }
+}
+
+/* Custom subtle scrollbars for studio panels */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2A313D;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
